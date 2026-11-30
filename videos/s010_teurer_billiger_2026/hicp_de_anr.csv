@@ -1,0 +1,427 @@
+# HVPI Deutschland, Veränderung Okt 2026 ggü. Okt 2025 in %. Quelle: Eurostat via EZB Data Portal,
+# Serien HICP.M.DE.N.[Code].4D0.ANR, abgerufen 2026-11-30
+code;rate;title
+000000;2.9;HICP Inflation rate - Total - Annual rate of change
+010000;0.4;HICP Inflation rate - Food and non-alcoholic beverages - Annual rate of change
+011000;0.6;HICP Inflation rate - Food - Annual rate of change
+011100;1;HICP Inflation rate - Cereals and cereal products (ND) - Annual rate of change
+011110;-9.7;HICP Inflation rate - Cereals (ND) - Annual rate of change
+011120;1.4;HICP Inflation rate - Flour of cereals (ND) - Annual rate of change
+011130;1.5;HICP Inflation rate - Bread and bakery products (ND) - Annual rate of change
+011140;2.4;HICP Inflation rate - Breakfast cereals (ND) - Annual rate of change
+011150;-2.6;HICP Inflation rate - Macaroni, noodles, couscous and similar pasta products (ND) - Annual rate of change
+011190;-0.7;HICP Inflation rate - Other milled cereal and grain products (ND) - Annual rate of change
+011200;-0.2;HICP Inflation rate - Live animals, and meat and other parts of slaughtered land animals (ND) - Annual rate of change
+011220;0.5;HICP Inflation rate - Meat, fresh, chilled or frozen (ND) - Annual rate of change
+011221;2;HICP Inflation rate - Meat of bovine animals, fresh, chilled or frozen (ND) - Annual rate of change
+011222;-4.5;HICP Inflation rate - Meat of pigs, fresh, chilled or frozen (ND) - Annual rate of change
+011223;6.4;HICP Inflation rate - Meat of goats, lambs and sheep, fresh, chilled or frozen (ND) - Annual rate of change
+011224;3;HICP Inflation rate - Meat of poultry, fresh, chilled or frozen (ND) - Annual rate of change
+011225;7.5;HICP Inflation rate - Meat of hares and rabbits fresh, chilled or frozen (ND) - Annual rate of change
+011230;-0.7;HICP Inflation rate - Meat, dried, salted, in brine or smoked (ND) - Annual rate of change
+011240;2.8;HICP Inflation rate - Offal, blood and other parts of slaughtered animals, fresh, chilled or frozen, dried, salted, in brine or smoked (ND) - Annual rate of change
+011250;-0.6;HICP Inflation rate - Preparations of meat, offal, blood and other parts of slaughtered animals (ND) - Annual rate of change
+011300;4.2;HICP Inflation rate - Fish and other seafood (ND) - Annual rate of change
+011310;5.4;HICP Inflation rate - Fish, live, fresh, chilled or frozen (ND) - Annual rate of change
+011320;3.2;HICP Inflation rate - Fish, dried, salted, in brine or smoked (ND) - Annual rate of change
+011330;5.7;HICP Inflation rate - Fish preparations (ND) - Annual rate of change
+011340;-1.5;HICP Inflation rate - Other seafood, live, fresh, chilled or frozen (ND) - Annual rate of change
+011360;0.2;HICP Inflation rate - Other seafood preparations (ND) - Annual rate of change
+011400;-2.2;HICP Inflation rate - Milk, other dairy products and eggs (ND) - Annual rate of change
+011410;-8.9;HICP Inflation rate - Raw and whole milk (ND) - Annual rate of change
+011420;-10.1;HICP Inflation rate - Skimmed milk (ND) - Annual rate of change
+011430;-7.7;HICP Inflation rate - Other milk and cream (ND) - Annual rate of change
+011440;-0.5;HICP Inflation rate - Non-animal milk (ND) - Annual rate of change
+011450;-4.7;HICP Inflation rate - Cheese (ND) - Annual rate of change
+011460;3.1;HICP Inflation rate - Yoghurt and similar products (ND) - Annual rate of change
+011470;0.9;HICP Inflation rate - Milk-based dessert and beverages (ND) - Annual rate of change
+011480;14.2;HICP Inflation rate - Eggs (ND) - Annual rate of change
+011490;4.3;HICP Inflation rate - Other dairy products (ND) - Annual rate of change
+011500;-9.3;HICP Inflation rate - Oils and fats (ND) - Annual rate of change
+011510;0.6;HICP Inflation rate - Vegetable oils (ND) - Annual rate of change
+011520;-17.8;HICP Inflation rate - Butter and other oils and fats derived from milk (ND) - Annual rate of change
+011530;3.1;HICP Inflation rate - Margarine and similar preparations (ND) - Annual rate of change
+011590;-4.2;HICP Inflation rate - Other animal oils and fats (ND) - Annual rate of change
+011600;-2;HICP Inflation rate - Fruits and nuts (ND) - Annual rate of change
+011610;-1.9;HICP Inflation rate - Dates, figs and tropical fruits, fresh (ND) - Annual rate of change
+011620;-5.4;HICP Inflation rate - Citrus fruits, fresh (ND) - Annual rate of change
+011630;-5;HICP Inflation rate - Stone fruits and pome fruits, fresh (ND) - Annual rate of change
+011640;3.9;HICP Inflation rate - Berries, fresh (ND) - Annual rate of change
+011650;1.8;HICP Inflation rate - Other fruits, fresh (ND) - Annual rate of change
+011660;10;HICP Inflation rate - Fruits, frozen (ND) - Annual rate of change
+011670;-0.2;HICP Inflation rate - Fruits, dried and dehydrated (ND) - Annual rate of change
+011680;-3.9;HICP Inflation rate - Nuts, in shell or shelled (ND) - Annual rate of change
+011690;0.7;HICP Inflation rate - Fruits and nuts, ground, and in other preparations (ND) - Annual rate of change
+011700;8.8;HICP Inflation rate - Vegetables, tubers, plantains, cooking bananas and pulses (ND) - Annual rate of change
+011710;7.6;HICP Inflation rate - Leafy or stem vegetables, fresh or chilled (ND) - Annual rate of change
+011720;14.9;HICP Inflation rate - Fruit-bearing vegetables, fresh or chilled (ND) - Annual rate of change
+011730;5.9;HICP Inflation rate - Green leguminous vegetables, fresh or chilled (ND) - Annual rate of change
+011740;7.5;HICP Inflation rate - Other vegetables, fresh or chilled (ND) - Annual rate of change
+011750;13;HICP Inflation rate - Tubers, plantains and cooking bananas, fresh or chilled (ND) - Annual rate of change
+011760;0.4;HICP Inflation rate - Pulses (ND) - Annual rate of change
+011780;0.4;HICP Inflation rate - Vegetables, tubers, plantains and cooking bananas, frozen (ND) - Annual rate of change
+011790;0.5;HICP Inflation rate - Vegetables, tubers, plantains, cooking bananas and pulses, ground, and in other preparations (ND) - Annual rate of change
+011800;0.3;HICP Inflation rate - Sugar, confectionery and desserts (ND) - Annual rate of change
+011810;0.6;HICP Inflation rate - Cane sugar and beet sugar (ND) - Annual rate of change
+011820;1.5;HICP Inflation rate - Other sugars and sugar substitutes (ND) - Annual rate of change
+011830;7.7;HICP Inflation rate - Jams, marmalades, fruit jellies, purees and pastes, and honey (ND) - Annual rate of change
+011840;2.3;HICP Inflation rate - Nut purees, nut butters and nut pastes (ND) - Annual rate of change
+011850;-0.3;HICP Inflation rate - Chocolate, cocoa and cocoa-based food products (ND) - Annual rate of change
+011860;-1.5;HICP Inflation rate - Ice, ice cream and sorbets (ND) - Annual rate of change
+011890;-0.4;HICP Inflation rate - Other sugar confectionery and desserts n.e.c. (ND) - Annual rate of change
+011900;1.1;HICP Inflation rate - Ready-made food and other food products (ND) - Annual rate of change
+011910;1;HICP Inflation rate - Ready-made food (ND) - Annual rate of change
+011920;1.9;HICP Inflation rate - Baby food (ND) - Annual rate of change
+011930;1.4;HICP Inflation rate - Salt, condiments and sauces (ND) - Annual rate of change
+011940;2.5;HICP Inflation rate - Spices, culinary herbs and seeds (ND) - Annual rate of change
+011990;-0.5;HICP Inflation rate - Other food products n.e.c. (ND) - Annual rate of change
+012000;-1.4;HICP Inflation rate - Non-alcoholic beverages - Annual rate of change
+012100;-4.8;HICP Inflation rate - Fruit and vegetable juices (ND) - Annual rate of change
+012200;-4.7;HICP Inflation rate - Coffee and coffee substitutes (ND) - Annual rate of change
+012300;-0.1;HICP Inflation rate - Tea, mate and other plant-derived products for infusion (ND) - Annual rate of change
+012500;3.5;HICP Inflation rate - Water (ND) - Annual rate of change
+012600;-1.1;HICP Inflation rate - Soft drinks (ND) - Annual rate of change
+012900;4.3;HICP Inflation rate - Other non-alcoholic beverages (ND) - Annual rate of change
+020000;3.8;HICP Inflation rate - Alcoholic beverages, tobacco and narcotics - Annual rate of change
+021000;1.5;HICP Inflation rate - Alcoholic beverages - Annual rate of change
+021100;0.9;HICP Inflation rate - Spirits and liquors (ND) - Annual rate of change
+021200;-0.2;HICP Inflation rate - Wine (ND) - Annual rate of change
+021210;-0.2;HICP Inflation rate - Wine from grapes (ND) - Annual rate of change
+021220;0.3;HICP Inflation rate - Wine from other sources (ND) - Annual rate of change
+021300;3.8;HICP Inflation rate - Beer (ND) - Annual rate of change
+021900;5.1;HICP Inflation rate - Other alcoholic beverages (ND) - Annual rate of change
+023000;5.9;HICP Inflation rate - Tobacco (ND) - Annual rate of change
+023010;5.7;HICP Inflation rate - Cigarettes (ND) - Annual rate of change
+023020;13.1;HICP Inflation rate - Cigars (ND) - Annual rate of change
+023090;5.9;HICP Inflation rate - Other tobacco products (ND) - Annual rate of change
+030000;-0.1;HICP Inflation rate - Clothing and footwear - Annual rate of change
+031000;-0.2;HICP Inflation rate - Clothing - Annual rate of change
+031100;2.2;HICP Inflation rate - Clothing materials (SD) - Annual rate of change
+031200;-0.4;HICP Inflation rate - Garments (SD) - Annual rate of change
+031210;-0.5;HICP Inflation rate - Garments for men or boys (SD) - Annual rate of change
+031220;-0.3;HICP Inflation rate - Garments for women or girls (SD) - Annual rate of change
+031230;0.6;HICP Inflation rate - Garments for infants (under 2 years of age) (SD) - Annual rate of change
+031300;2.7;HICP Inflation rate - Other articles of clothing and clothing accessories (SD) - Annual rate of change
+031310;2.9;HICP Inflation rate - Other articles of clothing (SD) - Annual rate of change
+031320;2.3;HICP Inflation rate - Clothing accessories (SD) - Annual rate of change
+031400;4.5;HICP Inflation rate - Cleaning, repair, tailoring and hire of clothing (S) - Annual rate of change
+031410;4.7;HICP Inflation rate - Cleaning of clothing (S) - Annual rate of change
+031420;4.2;HICP Inflation rate - Repair, tailoring and hire of clothing (S) - Annual rate of change
+032000;0.4;HICP Inflation rate - Footwear - Annual rate of change
+032100;0.4;HICP Inflation rate - Shoes and other footwear (SD) - Annual rate of change
+032110;-0.1;HICP Inflation rate - Footwear for men (SD) - Annual rate of change
+032120;0.6;HICP Inflation rate - Footwear for women (SD) - Annual rate of change
+032130;0.5;HICP Inflation rate - Footwear for infants and children (SD) - Annual rate of change
+032200;3.1;HICP Inflation rate - Cleaning, repair and hire of footwear (S) - Annual rate of change
+040000;1.6;HICP Inflation rate - Housing, water, electricity, gas and other fuels - Annual rate of change
+041000;2.2;HICP Inflation rate - Actual rental payments made for housing - Annual rate of change
+041100;2.3;HICP Inflation rate - Actual rental payments made by tenants for main residence (S) - Annual rate of change
+041200;1.3;HICP Inflation rate - Other actual rental payments (S) - Annual rate of change
+041220;1.3;HICP Inflation rate - Garage rental payments and other rental payments made by tenants (S) - Annual rate of change
+043000;2.9;HICP Inflation rate - Maintenance, repair and security of the dwelling - Annual rate of change
+043100;1.2;HICP Inflation rate - Security equipment and materials for dwelling maintenance and repair - Annual rate of change
+043110;1.2;HICP Inflation rate - Materials for the maintenance and repair of the dwelling (ND) - Annual rate of change
+043120;0;HICP Inflation rate - Security equipment (SD) - Annual rate of change
+043200;5.6;HICP Inflation rate - Services for the maintenance, repair and security of the dwelling (S) - Annual rate of change
+044000;3.9;HICP Inflation rate - Water supply and miscellaneous services relating to the dwelling - Annual rate of change
+044100;5;HICP Inflation rate - Water supply (ND) - Annual rate of change
+044110;5;HICP Inflation rate - Water supply delivered through network systems (ND) - Annual rate of change
+044200;4;HICP Inflation rate - Refuse collection (S) - Annual rate of change
+044300;4.1;HICP Inflation rate - Sewage collection (S) - Annual rate of change
+044310;4.1;HICP Inflation rate - Sewage collection through sewer systems (S) - Annual rate of change
+044400;3.3;HICP Inflation rate - Other services related to the dwelling (S) - Annual rate of change
+044410;3.2;HICP Inflation rate - Charges for maintenance of multi-occupied buildings (S) - Annual rate of change
+044490;4.2;HICP Inflation rate - Other services related to the dwelling n.e.c. (S) - Annual rate of change
+045000;-0.6;HICP Inflation rate - Electricity, gas and other fuels - Annual rate of change
+045100;-5.2;HICP Inflation rate - Electricity (ND) - Annual rate of change
+045200;-1.1;HICP Inflation rate - Gas (ND) - Annual rate of change
+045210;-1.9;HICP Inflation rate - Natural gas through networks (ND) - Annual rate of change
+045220;28.2;HICP Inflation rate - Liquefied hydrocarbons (ND) - Annual rate of change
+045300;48.3;HICP Inflation rate - Liquid fuels (ND) - Annual rate of change
+045400;9.7;HICP Inflation rate - Solid fuels (ND) - Annual rate of change
+045420;14.4;HICP Inflation rate - Wood fuel, including pellets and briquettes (ND) - Annual rate of change
+045430;-1.4;HICP Inflation rate - Charcoal (ND) - Annual rate of change
+045500;0.2;HICP Inflation rate - Other energy for heating and cooling (ND) - Annual rate of change
+050000;-0.3;HICP Inflation rate - Furnishings, household equipment and routine household maintenance - Annual rate of change
+051000;-0.8;HICP Inflation rate - Furniture, furnishings, and loose carpets - Annual rate of change
+051100;-0.9;HICP Inflation rate - Furniture, furnishings and loose carpets (D) - Annual rate of change
+051110;-0.5;HICP Inflation rate - Household furniture (D) - Annual rate of change
+051120;-6;HICP Inflation rate - Garden and camping furniture (D) - Annual rate of change
+051130;-3.4;HICP Inflation rate - Lighting equipment (D) - Annual rate of change
+051140;0.9;HICP Inflation rate - Furnishings, loose carpets and rugs (D) - Annual rate of change
+051200;4.1;HICP Inflation rate - Repair, installation and hire of furniture, furnishings and loose carpets (S) - Annual rate of change
+052000;1.4;HICP Inflation rate - Household textiles - Annual rate of change
+052100;1.4;HICP Inflation rate - Household textiles (SD) - Annual rate of change
+052110;2.5;HICP Inflation rate - Furnishing fabrics and curtains (SD) - Annual rate of change
+052120;1.1;HICP Inflation rate - Bed linen and bedding (SD) - Annual rate of change
+052130;0.7;HICP Inflation rate - Table linen and bathroom linen (SD) - Annual rate of change
+052190;0.8;HICP Inflation rate - Other household textiles (SD) - Annual rate of change
+053000;-2.2;HICP Inflation rate - Household appliances - Annual rate of change
+053100;-2.5;HICP Inflation rate - Major electric and other household appliances (D) - Annual rate of change
+053110;-2.8;HICP Inflation rate - Major kitchen appliances (D) - Annual rate of change
+053120;-3.8;HICP Inflation rate - Major laundry appliances (D) - Annual rate of change
+053130;2.4;HICP Inflation rate - Heaters and air conditioners (D) - Annual rate of change
+053140;-3.1;HICP Inflation rate - Cleaning equipment (D) - Annual rate of change
+053190;2.5;HICP Inflation rate - Other major household appliances (D) - Annual rate of change
+053200;-2.2;HICP Inflation rate - Small household appliances (SD) - Annual rate of change
+053210;-2.2;HICP Inflation rate - Small appliances for the cooking and processing of food (SD) - Annual rate of change
+053220;-3.2;HICP Inflation rate - Small appliances for the preparation of beverages (SD) - Annual rate of change
+053290;0.8;HICP Inflation rate - Other small household appliances (SD) - Annual rate of change
+053300;3.3;HICP Inflation rate - Repair, installation and hire of household appliances (S) - Annual rate of change
+054000;0.2;HICP Inflation rate - Glassware, tableware and household utensils (SD) - Annual rate of change
+054010;3.2;HICP Inflation rate - Glassware, crystal ware, ceramic ware and china ware (SD) - Annual rate of change
+054020;-1.4;HICP Inflation rate - Cutlery, flatware and silverware (SD) - Annual rate of change
+054030;-0.8;HICP Inflation rate - Kitchen utensils and articles (SD) - Annual rate of change
+055000;-1.3;HICP Inflation rate - Tools and equipment for house and garden - Annual rate of change
+055100;-1;HICP Inflation rate - Motorized tools and equipment (D) - Annual rate of change
+055200;-1.8;HICP Inflation rate - Non-motorized tools and miscellaneous accessories (SD) - Annual rate of change
+055210;1.1;HICP Inflation rate - Non-motorized tools (SD) - Annual rate of change
+055220;-4.7;HICP Inflation rate - Miscellaneous accessories (SD) - Annual rate of change
+055300;4;HICP Inflation rate - Repair and hire of motorized and non-motorized tools and equipment (S) - Annual rate of change
+056000;1.5;HICP Inflation rate - Goods and services for routine household maintenance - Annual rate of change
+056100;0.2;HICP Inflation rate - Non-durable household goods (ND) - Annual rate of change
+056110;0.5;HICP Inflation rate - Household cleaning and maintenance products (ND) - Annual rate of change
+056190;0;HICP Inflation rate - Other non-durable household goods (ND) - Annual rate of change
+056200;2.9;HICP Inflation rate - Domestic services and household services (S) - Annual rate of change
+056210;0.7;HICP Inflation rate - Domestic services provided by paid staff (S) - Annual rate of change
+056290;4.7;HICP Inflation rate - Other household services (S) - Annual rate of change
+060000;5.8;HICP Inflation rate - Health - Annual rate of change
+061000;10;HICP Inflation rate - Medicines and health products - Annual rate of change
+061100;21.5;HICP Inflation rate - Medicines (ND) - Annual rate of change
+061110;25.9;HICP Inflation rate - Medicines, vaccines and other pharmaceutical preparations (ND) - Annual rate of change
+061120;2.3;HICP Inflation rate - Herbal medicines and homeopathic products (ND) - Annual rate of change
+061200;1.6;HICP Inflation rate - Medical products (ND) - Annual rate of change
+061210;1;HICP Inflation rate - Medical diagnostic products (ND) - Annual rate of change
+061220;2.6;HICP Inflation rate - Preventive and protective devices (ND) - Annual rate of change
+061230;0.9;HICP Inflation rate - Treatment devices for personal use (ND) - Annual rate of change
+061300;1.7;HICP Inflation rate - Assistive products (D) - Annual rate of change
+061310;2.3;HICP Inflation rate - Assistive products for vision (D) - Annual rate of change
+061320;-1.2;HICP Inflation rate - Assistive products for hearing and communication (D) - Annual rate of change
+061330;-0.1;HICP Inflation rate - Assistive products for mobility and daily living (D) - Annual rate of change
+062000;2.5;HICP Inflation rate - Outpatient care services - Annual rate of change
+062100;0;HICP Inflation rate - Preventive care services (S) - Annual rate of change
+062110;0;HICP Inflation rate - Immunization services (S) - Annual rate of change
+062190;0;HICP Inflation rate - Other preventive care services (S) - Annual rate of change
+062200;3.3;HICP Inflation rate - Outpatient dental services (S) - Annual rate of change
+062210;1.6;HICP Inflation rate - Dental preventive services (S) - Annual rate of change
+062290;3.3;HICP Inflation rate - Other outpatient dental services (S) - Annual rate of change
+062300;3.1;HICP Inflation rate - Other outpatient care services (S) - Annual rate of change
+062310;0.8;HICP Inflation rate - Outpatient curative and rehabilitative services (S) - Annual rate of change
+062320;7.4;HICP Inflation rate - Outpatient long-term care services (S) - Annual rate of change
+063000;5.5;HICP Inflation rate - Inpatient care services - Annual rate of change
+063100;3.9;HICP Inflation rate - Inpatient curative and rehabilitative services (S) - Annual rate of change
+063200;6.6;HICP Inflation rate - Inpatient long-term care services (S) - Annual rate of change
+064000;0;HICP Inflation rate - Other health services - Annual rate of change
+064100;0;HICP Inflation rate - Diagnostic imaging services and medical laboratory services (S) - Annual rate of change
+070000;7.7;HICP Inflation rate - Transport - Annual rate of change
+071000;1.4;HICP Inflation rate - Purchase of vehicles - Annual rate of change
+071100;1.9;HICP Inflation rate - Motor cars (D) - Annual rate of change
+071110;2;HICP Inflation rate - New motor cars (D) - Annual rate of change
+071120;1.8;HICP Inflation rate - Second-hand motor cars (D) - Annual rate of change
+071200;-0.2;HICP Inflation rate - Motorcycles (D) - Annual rate of change
+071300;-2;HICP Inflation rate - Bicycles (D) - Annual rate of change
+072000;14.1;HICP Inflation rate - Operation of personal transport equipment - Annual rate of change
+072100;0.2;HICP Inflation rate - Parts and accessories for personal transport equipment (SD) - Annual rate of change
+072110;-0.3;HICP Inflation rate - Tyres (SD) - Annual rate of change
+072120;3.6;HICP Inflation rate - Parts for personal transport equipment (SD) - Annual rate of change
+072130;-1.6;HICP Inflation rate - Accessories for personal transport equipment (SD) - Annual rate of change
+072200;28.6;HICP Inflation rate - Fuels and lubricants for personal transport equipment (ND) - Annual rate of change
+072210;39.6;HICP Inflation rate - Diesel (ND) - Annual rate of change
+072220;25.8;HICP Inflation rate - Petrol (ND) - Annual rate of change
+072230;3.8;HICP Inflation rate - Other fuels for personal transport equipment (ND) - Annual rate of change
+072240;14.4;HICP Inflation rate - Lubricants (ND) - Annual rate of change
+072300;4.8;HICP Inflation rate - Maintenance and repair of personal transport equipment (S) - Annual rate of change
+072400;1.1;HICP Inflation rate - Other services related to personal transport equipment (S) - Annual rate of change
+072410;4;HICP Inflation rate - Parking services (S) - Annual rate of change
+072420;7.7;HICP Inflation rate - Toll facilities (S) - Annual rate of change
+072430;0.7;HICP Inflation rate - Driving lessons, tests, licences and roadworthiness tests (S) - Annual rate of change
+072440;0.1;HICP Inflation rate - Hire of personal transport equipment without driver (S) - Annual rate of change
+073000;2.5;HICP Inflation rate - Passenger transport services - Annual rate of change
+073100;-0.7;HICP Inflation rate - Passenger transport by railway (S) - Annual rate of change
+073110;-0.7;HICP Inflation rate - Passenger transport by train (S) - Annual rate of change
+073200;3.8;HICP Inflation rate - Passenger transport by road (S) - Annual rate of change
+073300;1.2;HICP Inflation rate - Passenger transport by air (S) - Annual rate of change
+073310;-3.1;HICP Inflation rate - Passenger transport by air, domestic (S) - Annual rate of change
+073320;1.6;HICP Inflation rate - Passenger transport by air, international (S) - Annual rate of change
+073400;6.8;HICP Inflation rate - Passenger transport by sea and inland waterway (S) - Annual rate of change
+073500;6.2;HICP Inflation rate - Combined passenger transport (S) - Annual rate of change
+074000;1.3;HICP Inflation rate - Transport services for goods - Annual rate of change
+074100;0.5;HICP Inflation rate - Postal and courier services (S) - Annual rate of change
+074110;0;HICP Inflation rate - Letter handling services (S) - Annual rate of change
+074120;1;HICP Inflation rate - Courier and parcel delivery services (S) - Annual rate of change
+074900;4.2;HICP Inflation rate - Other transport of goods (S) - Annual rate of change
+074910;4.8;HICP Inflation rate - Removal and storage services (S) - Annual rate of change
+074920;5;HICP Inflation rate - Delivery of goods (S) - Annual rate of change
+080000;1.7;HICP Inflation rate - Information and communication - Annual rate of change
+081000;5.3;HICP Inflation rate - Information and communication equipment - Annual rate of change
+081100;0.5;HICP Inflation rate - Fixed telephone equipment (D) - Annual rate of change
+081200;12.2;HICP Inflation rate - Mobile telephone equipment (D) - Annual rate of change
+081300;10.9;HICP Inflation rate - Information processing equipment (D) - Annual rate of change
+081310;14.7;HICP Inflation rate - Computers, laptops and tablets (D) - Annual rate of change
+081320;1.4;HICP Inflation rate - Peripheral equipment and its consumable components (D) - Annual rate of change
+081400;-5.5;HICP Inflation rate - Equipment for the reception, recording and reproduction of sound and vision (D) - Annual rate of change
+081500;43.8;HICP Inflation rate - Unrecorded recording media (SD) - Annual rate of change
+081900;3.9;HICP Inflation rate - Other information and communication equipment and accessories (D) - Annual rate of change
+081910;3.4;HICP Inflation rate - Other information and communication equipment (D) - Annual rate of change
+081920;7.8;HICP Inflation rate - Other information and communication accessories (SD) - Annual rate of change
+082000;-8.5;HICP Inflation rate - Software, excluding games (S) - Annual rate of change
+083000;-0.8;HICP Inflation rate - Information and communication services - Annual rate of change
+083100;2.9;HICP Inflation rate - Fixed communication services (S) - Annual rate of change
+083200;-1;HICP Inflation rate - Mobile communication services (S) - Annual rate of change
+083300;-0.5;HICP Inflation rate - Internet access provision services and online storage services (S) - Annual rate of change
+083400;0.6;HICP Inflation rate - Bundled telecommunication services (S) - Annual rate of change
+083500;2.2;HICP Inflation rate - Repair and rental of information and communication equipment (S) - Annual rate of change
+083900;-5.5;HICP Inflation rate - Other information and communication services (S) - Annual rate of change
+083920;-5.5;HICP Inflation rate - Subscriptions to audiovisual streaming services and rental of audiovisual content (S) - Annual rate of change
+090000;0.8;HICP Inflation rate - Recreation, sport and culture - Annual rate of change
+091000;0.9;HICP Inflation rate - Recreational durables - Annual rate of change
+091100;0.1;HICP Inflation rate - Photographic and cinematographic equipment and optical instruments (D) - Annual rate of change
+091110;-2.5;HICP Inflation rate - Cameras (D) - Annual rate of change
+091120;1.2;HICP Inflation rate - Accessories for photographic and cinematographic equipment (D) - Annual rate of change
+091130;-10.8;HICP Inflation rate - Optical instruments (D) - Annual rate of change
+091200;1.8;HICP Inflation rate - Major recreational durables (D) - Annual rate of change
+091210;4;HICP Inflation rate - Camper vans, caravans and trailers (D) - Annual rate of change
+091230;-5.1;HICP Inflation rate - Boats, yachts, outboard motors and other water-sport equipment (D) - Annual rate of change
+091240;-4.9;HICP Inflation rate - Horses, ponies, camels and dromedaries and accessories (D) - Annual rate of change
+091290;2.7;HICP Inflation rate - Other major recreational durables (D) - Annual rate of change
+092000;-5.5;HICP Inflation rate - Other recreational goods - Annual rate of change
+092100;-7.8;HICP Inflation rate - Games, toys and hobby-related articles (SD) - Annual rate of change
+092110;-17.3;HICP Inflation rate - Video game computers, consoles, game applications and software (SD) - Annual rate of change
+092120;-1.6;HICP Inflation rate - Other games, toys and hobby-related articles (SD) - Annual rate of change
+092130;0.3;HICP Inflation rate - Celebration articles (ND) - Annual rate of change
+092200;-2.4;HICP Inflation rate - Sporting, camping and open-air recreation equipment (SD) - Annual rate of change
+092210;-2.8;HICP Inflation rate - Sporting equipment (SD) - Annual rate of change
+092220;-0.6;HICP Inflation rate - Camping and open-air recreation equipment (SD) - Annual rate of change
+093000;1.7;HICP Inflation rate - Garden products and pets - Annual rate of change
+093100;2.1;HICP Inflation rate - Garden products, plants and flowers (ND) - Annual rate of change
+093110;1.1;HICP Inflation rate - Garden products (ND) - Annual rate of change
+093120;2.6;HICP Inflation rate - Plants, seeds and flowers (ND) - Annual rate of change
+093200;1.3;HICP Inflation rate - Pets and pet products (D) - Annual rate of change
+093210;4.3;HICP Inflation rate - Pets (D) - Annual rate of change
+093220;1;HICP Inflation rate - Products for pets and other household animals (ND) - Annual rate of change
+094000;-0.1;HICP Inflation rate - Recreational services - Annual rate of change
+094200;12.8;HICP Inflation rate - Hire, maintenance and repair of major recreational durables (S) - Annual rate of change
+094210;12.8;HICP Inflation rate - Hire, maintenance and repair of camper vans and caravans (S) - Annual rate of change
+094300;-5.1;HICP Inflation rate - Hire and repair of games, toys and hobby-related articles (S) - Annual rate of change
+094310;-5.1;HICP Inflation rate - Hire of game software and subscription to online games (S) - Annual rate of change
+094500;0.4;HICP Inflation rate - Veterinary and other services for pets (S) - Annual rate of change
+094600;2;HICP Inflation rate - Recreational and sporting services (S) - Annual rate of change
+094610;2.6;HICP Inflation rate - Recreational and leisure services (S) - Annual rate of change
+094620;1.4;HICP Inflation rate - Services associated with the practice of sports (S) - Annual rate of change
+094630;5.8;HICP Inflation rate - Services associated with attendance at sporting events (S) - Annual rate of change
+095000;-4.7;HICP Inflation rate - Cultural goods - Annual rate of change
+095100;-0.8;HICP Inflation rate - Musical instruments (D) - Annual rate of change
+095200;-9.7;HICP Inflation rate - Audiovisual media (SD) - Annual rate of change
+096000;3.3;HICP Inflation rate - Cultural services - Annual rate of change
+096100;3.1;HICP Inflation rate - Services provided by cinemas, theatres and concert venues (S) - Annual rate of change
+096200;5;HICP Inflation rate - Services provided by museums, libraries and cultural sites (S) - Annual rate of change
+096300;1.9;HICP Inflation rate - Photographic services (S) - Annual rate of change
+096900;3;HICP Inflation rate - Other cultural services (S) - Annual rate of change
+097000;2.3;HICP Inflation rate - Newspapers, books and stationery - Annual rate of change
+097100;0.2;HICP Inflation rate - Books (SD) - Annual rate of change
+097110;1.7;HICP Inflation rate - Educational books and textbooks (SD) - Annual rate of change
+097190;0;HICP Inflation rate - Other books (SD) - Annual rate of change
+097200;5;HICP Inflation rate - Newspapers and periodicals (ND) - Annual rate of change
+097210;4.4;HICP Inflation rate - Newspapers (ND) - Annual rate of change
+097220;6.4;HICP Inflation rate - Magazines and periodicals (ND) - Annual rate of change
+097300;1.1;HICP Inflation rate - Miscellaneous printed matter (ND) - Annual rate of change
+097400;0.8;HICP Inflation rate - Stationery and drawing materials (ND) - Annual rate of change
+098000;2.8;HICP Inflation rate - Package holidays (S) - Annual rate of change
+100000;3.8;HICP Inflation rate - Education services - Annual rate of change
+101000;5.5;HICP Inflation rate - Early childhood and primary education (S) - Annual rate of change
+101010;5.6;HICP Inflation rate - Early childhood education (S) - Annual rate of change
+101020;5;HICP Inflation rate - Primary education (S) - Annual rate of change
+102000;1.4;HICP Inflation rate - Secondary education (S) - Annual rate of change
+104000;1.4;HICP Inflation rate - Tertiary education (S) - Annual rate of change
+105000;3.5;HICP Inflation rate - Education not defined by level (S) - Annual rate of change
+105010;1.3;HICP Inflation rate - Tutoring (S) - Annual rate of change
+105090;4.2;HICP Inflation rate - Other education not defined by level (S) - Annual rate of change
+110000;3;HICP Inflation rate - Restaurants and accommodation services - Annual rate of change
+111000;2.9;HICP Inflation rate - Food and beverage serving services - Annual rate of change
+111100;2.9;HICP Inflation rate - Restaurants, cafes and the like (S) - Annual rate of change
+111110;2.3;HICP Inflation rate - Restaurants, cafes and the like - with full service (S) - Annual rate of change
+111120;3.6;HICP Inflation rate - Restaurants, cafes and the like - with limited service (S) - Annual rate of change
+111200;3;HICP Inflation rate - Canteens, cafeterias and refectories (S) - Annual rate of change
+111210;3.9;HICP Inflation rate - Canteens and cafeterias of universities, schools and kindergartens (S) - Annual rate of change
+111290;2.2;HICP Inflation rate - Other canteens, cafeterias and refectories (S) - Annual rate of change
+112000;3.2;HICP Inflation rate - Accommodation services (S) - Annual rate of change
+112010;2.7;HICP Inflation rate - Hotels, motels, inns and similar accommodation services (S) - Annual rate of change
+112020;4.8;HICP Inflation rate - Holiday centres, camping sites, youth hostels and similar accommodation services (S) - Annual rate of change
+112030;3.1;HICP Inflation rate - Accommodation services of boarding schools, universities and other educational establishments (S) - Annual rate of change
+120000;1.4;HICP Inflation rate - Insurance and financial services - Annual rate of change
+121000;1.8;HICP Inflation rate - Insurance - Annual rate of change
+121100;0.6;HICP Inflation rate - Life and accident insurance (S) - Annual rate of change
+121200;8.7;HICP Inflation rate - Insurance connected with health (S) - Annual rate of change
+121300;-5.5;HICP Inflation rate - Insurance connected with dwellings (S) - Annual rate of change
+121400;0;HICP Inflation rate - Insurance connected with transport (S) - Annual rate of change
+121410;-0.1;HICP Inflation rate - Personal transport insurance (S) - Annual rate of change
+121420;2.3;HICP Inflation rate - Travel insurance (S) - Annual rate of change
+121900;2.8;HICP Inflation rate - Other insurance (S) - Annual rate of change
+122000;0.6;HICP Inflation rate - Financial services - Annual rate of change
+122200;0.6;HICP Inflation rate - Explicit charges by deposit-taking corporations (S) - Annual rate of change
+130000;3.1;HICP Inflation rate - Personal care, social protection and miscellaneous goods and services - Annual rate of change
+131000;2.6;HICP Inflation rate - Personal care - Annual rate of change
+131100;-2.2;HICP Inflation rate - Electric appliances for personal care (SD) - Annual rate of change
+131110;-2.2;HICP Inflation rate - Purchase of electric appliances for personal care (SD) - Annual rate of change
+131200;1.2;HICP Inflation rate - Other appliances, articles and products for personal care (ND) - Annual rate of change
+131300;4.3;HICP Inflation rate - Hairdressing salons and personal grooming establishments (S) - Annual rate of change
+131310;4.5;HICP Inflation rate - Hairdressing (S) - Annual rate of change
+131320;4;HICP Inflation rate - Personal grooming treatments (S) - Annual rate of change
+132000;3.6;HICP Inflation rate - Other personal effects - Annual rate of change
+132100;5.8;HICP Inflation rate - Jewellery and watches (D) - Annual rate of change
+132110;5.9;HICP Inflation rate - Purchase of jewellery and watches (D) - Annual rate of change
+132120;5.4;HICP Inflation rate - Repair and hire of jewellery, clocks and watches (S) - Annual rate of change
+132900;-0.1;HICP Inflation rate - Other personal effects n.e.c. (SD) - Annual rate of change
+132910;-0.1;HICP Inflation rate - Travel goods, baby articles and other personal effects n.e.c. (SD) - Annual rate of change
+133000;4.2;HICP Inflation rate - Social protection (S) - Annual rate of change
+133010;5.2;HICP Inflation rate - Childcare services (S) - Annual rate of change
+133020;3.7;HICP Inflation rate - Retirement homes for elderly persons and residences for disabled persons, not providing medical care (S) - Annual rate of change
+133030;4.9;HICP Inflation rate - Home care services for elderly and disabled (S) - Annual rate of change
+139000;2.9;HICP Inflation rate - Other services (S) - Annual rate of change
+139090;2.9;HICP Inflation rate - Other services n.e.c. (S) - Annual rate of change
+ADMFUL;4.5;HICP Inflation rate - Fully administered prices - Annual rate of change
+ADMIN0;5;HICP Inflation rate - Administered prices - Annual rate of change
+ADMIXE;5;HICP Inflation rate - Administered prices excluding energy - Annual rate of change
+ADMMAI;5.5;HICP Inflation rate - Mainly administered prices - Annual rate of change
+ADMXEF;5;HICP Inflation rate - Administered prices excluding energy and food - Annual rate of change
+COMM00;-0.3;HICP Inflation rate - Services related to communication - Annual rate of change
+EDUHS0;5.5;HICP Inflation rate - Education, health and social protection - Annual rate of change
+EFOODU;8.8;HICP Inflation rate - Energy and unprocessed food - Annual rate of change
+ELGAS0;-3.3;HICP Inflation rate - Electricity and gas - Annual rate of change
+ESEAS0;9.6;HICP Inflation rate - Energy and seasonal food - Annual rate of change
+FDPXAT;-1.2;HICP Inflation rate - Processed food excluding alcohol and tobacco - Annual rate of change
+FOOD00;1.1;HICP Inflation rate - Food including alcohol and tobacco - Annual rate of change
+FOODPR;0.2;HICP Inflation rate - Processed food including alcohol and tobacco - Annual rate of change
+FOODPX;-0.8;HICP Inflation rate - Food excluding tobacco - Annual rate of change
+FOODUN;3.9;HICP Inflation rate - Unprocessed food - Annual rate of change
+FROOPP;4.9;HICP Inflation rate - Frequent out-of-pocket purchases - Annual rate of change
+FUELL0;30.2;HICP Inflation rate - Liquid fuels and fuels and lubricants for personal transport equipment - Annual rate of change
+GOODS0;3;HICP Inflation rate - Goods (overall index excluding services) - Annual rate of change
+HOUSE0;2.5;HICP Inflation rate - Services related to housing - Annual rate of change
+IGOODS;3.9;HICP Inflation rate - Industrial goods - Annual rate of change
+IGXE00;1.6;HICP Inflation rate - Non-energy industrial goods - Annual rate of change
+IGXEDU;1.3;HICP Inflation rate - Non-energy industrial goods, durables only - Annual rate of change
+IGXEND;4.8;HICP Inflation rate - Non-energy industrial goods, non-durables only - Annual rate of change
+IGXESD;-0.7;HICP Inflation rate - Non-energy industrial goods, semi-durables only - Annual rate of change
+MISC00;3.4;HICP Inflation rate - Services - miscellaneous - Annual rate of change
+NRGY00;10.9;HICP Inflation rate - Energy - Annual rate of change
+RECR00;2.4;HICP Inflation rate - Services related to recreation, including repairs and personal care - Annual rate of change
+RECR01;2.9;HICP Inflation rate - Services related to package holidays and accommodation - Annual rate of change
+RECR02;2.5;HICP Inflation rate - Services related to recreation, excluding package holidays and accommodation - Annual rate of change
+SEAS00;4;HICP Inflation rate - Seasonal food - Annual rate of change
+SERV00;2.6;HICP Inflation rate - Services (overall index excluding goods) - Annual rate of change
+TRANSP;2.6;HICP Inflation rate - Services related to transport - Annual rate of change
+X02000;2.8;HICP Inflation rate - Total excluding alcohol and tobacco - Annual rate of change
+X02300;2.8;HICP Inflation rate - Total excluding tobacco - Annual rate of change
+X04000;3.1;HICP Inflation rate - Total excluding housing - Annual rate of change
+XADMFU;2.7;HICP Inflation rate - Total excluding fully administered prices - Annual rate of change
+XADMIN;2.5;HICP Inflation rate - Total excluding administered prices - Annual rate of change
+XADMMA;2.7;HICP Inflation rate - Total excluding mainly administered prices - Annual rate of change
+XE0000;2.1;HICP Inflation rate - Total excluding energy - Annual rate of change
+XEDUHS;2.6;HICP Inflation rate - Total excluding Education, health and social protection - Annual rate of change
+XEF000;2.3;HICP Inflation rate - Total excluding energy, food, alcohol and tobacco - Annual rate of change
+XEFUN0;2;HICP Inflation rate - Total excluding energy and unprocessed food - Annual rate of change
+XESEAS;2;HICP Inflation rate - Total excluding energy and seasonal food - Annual rate of change
+XFROOP;1.7;HICP Inflation rate - Total excluding frequent out-of-pocket purchases - Annual rate of change
+XFUELL;1.8;HICP Inflation rate - Total excluding liquid fuels and lubricants for personal transport equipment - Annual rate of change
+XSEAS0;2.8;HICP Inflation rate - Total excluding seasonal food - Annual rate of change
