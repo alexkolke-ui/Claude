@@ -36,15 +36,18 @@ Skript → Google-TTS (Stimme `de-DE-Chirp3-HD-Iapetus`) → PIL-Animationen →
   Jede Short-Beschreibung bekommt unter dem ersten Absatz „▶ Ganzes Video: https://youtu.be/<ID des Langvideos>“.
 - Formate abwechseln, nicht 5× dieselbe Kartenoptik: „Zahl der Woche“, „Mythos vs. Rechnung“, „Was kostet X wirklich?“.
 
-## Shorts (1080×1920, `videos/sNNN_slug/`)
-- Vorlage: `videos/s001_milliarde/scenes.py`; `from lib.shorts import scene, CX, SAFE` schaltet auf Hochformat.
-- `scene(name, lines, draw)`: Zeilen als `(gesprochen, angezeigt)` → Stimme hört Zahlwörter,
-  eingebrannte Untertitel/SRT zeigen Ziffern. Inhalte in `SAFE` halten (unten/rechts liegen YouTube-Buttons).
-- Ziel 30–50 s, Aufhänger im ersten Satz; Build/Preview/Upload wie oben. Kein Thumbnail nötig.
-- Echte Daten als CSV mit Quellkopf neben `scenes.py` ablegen. Erreichbar: EZB Data Portal
-  (`data-api.ecb.europa.eu`, HVPI aller EU-Länder), Bundesbank (`api.statistiken.bundesbank.de`, VPI).
-  Eurostat und destatis.de sind von hier gesperrt.
-- YouTube-Beschreibung darf keine spitzen Klammern `<` `>` enthalten.
+### Freie Formate mit eingebrannten Untertiteln (s068+, ohne Langvideo-Bezug)
+- Toolkit `lib/shortkit.py`, Balkenrennen `lib/race.py`; Vorlage `videos/s068_milliarde/scenes.py`
+  (Race: `videos/s073_energiepreise/scenes.py`). Import immer mit `SIZE`: `from lib.shortkit import SIZE, CX, SAFE, scene`.
+- `scene(name, lines, draw)`: Zeilen als `(gesprochen, angezeigt)` → Stimme hört Zahlwörter, eingebrannte
+  Wort-für-Wort-Untertitel und SRT zeigen Ziffern. Inhalte in `SAFE` (x 60–930, y 230–1530), Untertitel bei y 1440.
+- Formate: „Zahl, die man nicht glaubt“, Balkenrennen mit echten Daten, „aktuelle Zahl erklärt“, Alltagsmathe.
+  Kein Verweis aufs Langvideo im Gesprochenen (Bindungskurve fällt dort ab); Antwort direkt nach dem Aufhänger,
+  Quellen ins Bild/in die Beschreibung statt in den zweiten Satz.
+- Echte Daten als CSV mit Quellkopf neben `scenes.py`. Erreichbar: EZB Data Portal (`data-api.ecb.europa.eu`:
+  HVPI-Unterindizes `HICP/M.DE.N.<code>.4D0.INX|ANR`, Banknoten `BKN`), Bundesbank (`api.statistiken.bundesbank.de`, VPI).
+  Eurostat und destatis.de sind von hier gesperrt; ECB-Wildcard-Abfragen (`..`) werden teils geblockt.
+- Termine: freitags 17:00; Test 26.12.–3.1. zusätzlich 12:00 an Doppel-Tagen (Auswertung 4.1.2027).
 
 ## Inhaltliche Regeln
 - Keine Anlageberatung, keine Produktempfehlungen; Annahmen + Formeln immer in die Beschreibung.
