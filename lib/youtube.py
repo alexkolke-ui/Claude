@@ -4,8 +4,7 @@ video upload, thumbnail and caption upload.
 Usage:
   python3 -m lib.youtube auth-url                      # prints the consent URL
   python3 -m lib.youtube auth-code '<redirect URL or code>'
-  python3 -m lib.youtube upload videos/v001_zinseszins [--public | --at 2026-12-04T16:00:00Z]
-  (--at: stays private and YouTube publishes it automatically at that time, UTC)
+  python3 -m lib.youtube upload videos/v001_zinseszins [--public]
 
 Needs env YT_CLIENT_ID / YT_CLIENT_SECRET (OAuth client of type "Desktop app").
 The refresh token is stored in build/.youtube_token.json (not committed).
@@ -98,7 +97,7 @@ def parse_metadata(md_path):
     return title, desc, tags
 
 
-def upload(video_dir, public=False, publish_at=None):
+def upload(video_dir, public=False):
     video_dir = Path(video_dir)
     slug = video_dir.name
     out = Path("output") / slug
@@ -111,8 +110,6 @@ def upload(video_dir, public=False, publish_at=None):
                    "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True,
                    "embeddable": True, "license": "youtube"},
     }
-    if publish_at:
-        meta["status"].update(privacyStatus="private", publishAt=publish_at)
     video = out / "video.mp4"
     size = video.stat().st_size
     r = _api("POST", "https://www.googleapis.com/upload/youtube/v3/videos"
@@ -123,8 +120,7 @@ def upload(video_dir, public=False, publish_at=None):
     res = _api("PUT", loc, video.read_bytes(), token=token,
                headers={"Content-Type": "video/mp4"})
     vid = res["id"]
-    print("Video:", f"https://youtu.be/{vid}", "Status:", res["status"]["privacyStatus"],
-          "publishAt:", res["status"].get("publishAt"))
+    print("Video:", f"https://youtu.be/{vid}", "Status:", res["status"]["privacyStatus"])
 
     thumb = out / "thumbnail.png"
     if thumb.exists():
@@ -155,8 +151,7 @@ if __name__ == "__main__":
     elif cmd == "auth-code":
         exchange(sys.argv[2])
     elif cmd == "upload":
-        at = sys.argv[sys.argv.index("--at") + 1] if "--at" in sys.argv else None
-        upload(sys.argv[2], public="--public" in sys.argv, publish_at=at)
+        upload(sys.argv[2], public="--public" in sys.argv)
     elif cmd == "check":
         print(parse_metadata(Path(sys.argv[2]) / "metadata.md"))
     else:
