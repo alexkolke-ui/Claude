@@ -78,6 +78,10 @@ def build(days=28):
               f"Kommentare {n(t['comments'])} · Geteilt {n(t['shares'])}", ""]
     L += ["## Videos", "", "| Video | Status | Aufrufe | Ø Dauer | Ø gesehen | Abos+ | Likes | Komm. |",
           "|---|---|---:|---:|---:|---:|---:|---:|"]
+    miss = ",".join(r["video"] for r in per if r["video"] not in vids)
+    if miss:  # ältere Videos jenseits der 50 neuesten Uploads
+        vids.update({v["id"]: v for v in _api("GET", DATA + f"videos?part=snippet,statistics,status,contentDetails"
+                                               f"&id={miss}", token=tok)["items"]})
     seen = set()
     for r in per:
         v = vids.get(r["video"])
