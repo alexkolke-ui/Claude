@@ -18,6 +18,16 @@ Skript → Google-TTS (Stimme `de-DE-Chirp3-HD-Iapetus`) → PIL-Animationen →
 5. Upload: `python3 -m lib.youtube upload videos/vNNN_slug` → landet als **privat** (API-Projekt ungeprüft);
    der Nutzer veröffentlicht selbst. Nie ohne Rückfrage öffentlich schalten.
 
+## Shorts (1080×1920, `videos/sNNN_slug/`)
+- Vorlage: `videos/s001_milliarde/scenes.py`; `from lib.shorts import scene, CX, SAFE` schaltet auf Hochformat.
+- `scene(name, lines, draw)`: Zeilen als `(gesprochen, angezeigt)` → Stimme hört Zahlwörter,
+  eingebrannte Untertitel/SRT zeigen Ziffern. Inhalte in `SAFE` halten (unten/rechts liegen YouTube-Buttons).
+- Ziel 30–50 s, Aufhänger im ersten Satz; Build/Preview/Upload wie oben. Kein Thumbnail nötig.
+- Echte Daten als CSV mit Quellkopf neben `scenes.py` ablegen. Erreichbar: EZB Data Portal
+  (`data-api.ecb.europa.eu`, HVPI aller EU-Länder), Bundesbank (`api.statistiken.bundesbank.de`, VPI).
+  Eurostat und destatis.de sind von hier gesperrt.
+- YouTube-Beschreibung darf keine spitzen Klammern `<` `>` enthalten.
+
 ## Inhaltliche Regeln
 - Keine Anlageberatung, keine Produktempfehlungen; Annahmen + Formeln immer in die Beschreibung.
 - Simulierte Daten als solche kennzeichnen; echte Daten mit Quelle.

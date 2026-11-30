@@ -1,4 +1,4 @@
-"""Small PIL toolkit for code-generated explainer animations (1920x1080)."""
+"""Small PIL toolkit for code-generated explainer animations (1920x1080, or 1080x1920 for Shorts)."""
 import math
 
 import numpy as np
@@ -73,6 +73,12 @@ def num(v):
     return f"{v:,.0f}".replace(",", ".")
 
 
+def set_size(w, h):
+    """Switch the canvas size (e.g. 1080x1920 for Shorts). Call before any drawing."""
+    global W, H
+    W, H = w, h
+
+
 # ---------- background ----------
 def make_background():
     y, x = np.mgrid[0:H, 0:W].astype(np.float32)
@@ -81,7 +87,11 @@ def make_background():
     base = np.array(BG, np.float32)[None, None, :] * (0.75 + 0.25 * v) + 6 * (v - 0.7)
     img = Image.fromarray(np.clip(base, 0, 255).astype(np.uint8), "RGB")
     d = ImageDraw.Draw(img)
-    d.text((60, 44), "R E C H E N W E G", font=font(22, "Bold"), fill=(70, 84, 110))
+    if H > W:   # vertical: brand centred at the top, below the Shorts status area
+        d.text((W / 2, 150), "R E C H E N W E G", font=font(26, "Bold"), fill=(70, 84, 110),
+               anchor="mm")
+    else:
+        d.text((60, 44), "R E C H E N W E G", font=font(22, "Bold"), fill=(70, 84, 110))
     return img
 
 

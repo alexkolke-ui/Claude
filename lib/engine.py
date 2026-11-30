@@ -27,6 +27,8 @@ class Scene:
     dur: float = 0.0
     start: float = 0.0                          # global start time
     extra: float = 0.0                          # extra hold time at the end
+    captions: list = None                       # on-screen/SRT text per sentence (digits instead
+                                                # of spelled-out numbers); defaults to sentences
 
     def c(self, i):
         return self.cues[i]
@@ -147,7 +149,7 @@ def srt_time(s):
 def write_srt(scenes, path):
     lines, n = [], 1
     for sc in scenes:
-        for s, c, e in zip(sc.sentences, sc.cues, sc.ends):
+        for s, c, e in zip(sc.captions or sc.sentences, sc.cues, sc.ends):
             lines += [str(n), f"{srt_time(sc.start + c)} --> {srt_time(sc.start + e + 0.2)}", s, ""]
             n += 1
     Path(path).write_text("\n".join(lines), encoding="utf-8")
