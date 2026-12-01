@@ -1,7 +1,7 @@
 # Themenplan 2027 – Ideen für ~10-Minuten-Videos (Stand 01.12.2026)
 
 Produziert und eingeplant (Montag 17:30): v018 Wie reich bist du? (07.12.), v019 Teilzeit oder Vollzeit (14.12.),
-v020 Erben und Schenken (21.12.), v017 Gehalt oder Extras (25.01.). 28.12. und 04.01. bewusst frei (Shorts-Test).
+v020 Erben und Schenken (21.12.), v021 Dienstwagen (11.01.), v022 Abfindung (18.01.), v017 Gehalt oder Extras (25.01.). 28.12. und 04.01. bewusst frei (Shorts-Test).
 
 Ziel: Entscheidungs- und Vergleichsfragen aus Sicht des Zuschauers („du“), 8–12 Minuten, echte Rechnung mit
 offiziellen Regeln/Daten. Vorbild-Format: `videos/v017_gehalt_oder_extras` (roter Faden, Beispielperson,

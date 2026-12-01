@@ -107,3 +107,40 @@ def sonderzahlung(monatslohn, betrag, stkl=1, kvz=KVZ_AVG, kinderlos=True):
 
 # Selbsttest: Beispielwert des Grundtarifs 2026 (zvE 30.000 € → 4.217 € ESt)
 assert uptab26(30000) == 4217 and uptab26(12348) == 0 and uptab26(12349) == 0
+
+
+# ---------------------------------------------------------------- Erweiterungen (v021/v022)
+def rechengroessen_2027():
+    """Vorläufige Beitragsbemessungsgrenzen 2027 setzen (KV/PV 76.500 €, RV/AV 106.200 € pro Jahr).
+    Der Einkommensteuertarif bleibt 2026 (Näherung, Tarif 2027 bei Erstellung Entwurf)."""
+    global BBGKVPV, BBGRVALV
+    BBGKVPV, BBGRVALV = D(76500), D(106200)
+
+
+def zve_jahr(jahreslohn, kvz=KVZ_AVG, kinderlos=True):
+    """Zu versteuerndes Einkommen aus Arbeitslohn wie im PAP (Werbungskosten-Pauschbetrag + Vorsorgepauschale)."""
+    zre4 = _down(D(jahreslohn), 2)
+    ztabfb = _down((D(1230) if zre4 >= 1230 else _up(zre4)) + D(36), 2)
+    vspr = _down(min(zre4, BBGRVALV) * RVSATZAN, 2)
+    kvsatzan = D(kvz) / 2 / 100 + D("0.07")
+    pvsatzan = D("0.018") + (D("0.006") if kinderlos else 0)
+    vspkvpv = _down(min(zre4, BBGKVPV) * (kvsatzan + pvsatzan), 2)
+    vsp = max(_up(vspkvpv + vspr), _up(vspr + min(_down(_down(AVSATZAN * min(zre4, BBGRVALV), 2) + vspkvpv, 2),
+                                                   D(1900))))
+    return max(D(0), zre4 - ztabfb - vsp)
+
+
+def _soli(est):
+    est = D(est)
+    return D(0) if est <= SOLZFREI else min(_down(est * D("5.5") / 100, 2), _down((est - SOLZFREI) * D("11.9") / 100, 2))
+
+
+def steuer_abfindung(jahreslohn, abfindung, fuenftel=True):
+    """Mehr-Einkommensteuer + Soli durch eine Abfindung (Grundtarif 2026), mit oder ohne Fünftelregelung (§ 34 EStG)."""
+    z = zve_jahr(jahreslohn)
+    e0 = uptab26(_down(z))
+    if fuenftel:
+        e1 = e0 + 5 * (uptab26(_down(z + D(abfindung) / 5)) - e0)
+    else:
+        e1 = uptab26(_down(z + D(abfindung)))
+    return float((e1 + _soli(e1)) - (e0 + _soli(e0)))
