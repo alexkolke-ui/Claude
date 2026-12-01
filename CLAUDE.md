@@ -34,6 +34,8 @@ Skript → Google-TTS (Stimme `de-DE-Chirp3-HD-Iapetus`) → PIL-Animationen →
 - Rhythmus (ab 30.11.2026): 1 Langvideo Do 17:30 + 4–5 Shorts (Mo, Di, Mi, Sa, So, je 17:00).
   Zusätzlich ab Dez. 2026: Vergleichs-Langvideo Mo 17:30 (v017+, Themen in `docs/themenplan-2027.md`);
   der Nutzer hat erlaubt, diese eigenständig zu produzieren und einzuplanen (nie sofort öffentlich).
+  **Autopilot:** Wochenablauf (Auswertung, Recherche, Produktion, Einplanung) in `docs/autopilot.md`;
+  freie Termine mit `python3 -m lib.kalender 70 --frei`.
   „Verknüpftes Video“ geht nicht per API – setzt der Nutzer im Studio (Checkliste: `docs/verknuepfte-videos.md`).
   Jede Short-Beschreibung bekommt unter dem ersten Absatz „▶ Ganzes Video: https://youtu.be/<ID des Langvideos>“.
 - Formate abwechseln, nicht 5× dieselbe Kartenoptik: „Zahl der Woche“, „Mythos vs. Rechnung“, „Was kostet X wirklich?“.
