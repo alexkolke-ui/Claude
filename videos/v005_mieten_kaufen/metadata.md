@@ -1,9 +1,10 @@
 # Video 005 – Upload-Metadaten
 
 ## Titel (max. 100 Zeichen)
-Mieten oder kaufen? Die Rechnung mit echten Zahlen (Bundesbank-Daten 2026)
+Mieten oder kaufen: Was ist 2026 wirklich günstiger? Nachgerechnet
 
 Alternativen für A/B-Test:
+- Mieten oder kaufen? Die Rechnung mit echten Zahlen (Bundesbank-Daten 2026) (bisheriger Titel)
 - Wohnung kostet 26 Jahresmieten: Lohnt sich Kaufen 2026 noch?
 - Mieten vs. Kaufen: Ab 1,5 % Wertsteigerung pro Jahr liegt der Käufer vorn
 

@@ -1,7 +1,10 @@
 # Video 011 – Upload-Metadaten
 
 ## Titel (max. 100 Zeichen)
-Steuererklärung 2026: Lohnt sie sich? Pendler, Homeoffice & was wirklich zurückkommt
+Lohnt sich deine Steuererklärung? So viel kommt wirklich zurück
+
+Alternativen für A/B-Test:
+- Steuererklärung 2026: Lohnt sie sich? Pendler, Homeoffice & was wirklich zurückkommt (bisheriger Titel)
 
 ## Beschreibung
 

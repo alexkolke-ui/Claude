@@ -1,7 +1,10 @@
 # Video 009 – Upload-Metadaten
 
 ## Titel (max. 100 Zeichen)
-Altersvorsorgedepot 2027: Bis zu 540 € Zulage – so funktioniert die neue Förderung
+Bis zu 540 € Zulage: So funktioniert das neue Altersvorsorgedepot
+
+Alternativen für A/B-Test:
+- Altersvorsorgedepot 2027: Bis zu 540 € Zulage – so funktioniert die neue Förderung (bisheriger Titel)
 
 ## Beschreibung
 

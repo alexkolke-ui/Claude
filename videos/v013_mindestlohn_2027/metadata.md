@@ -1,7 +1,10 @@
 # Video 013 – Upload-Metadaten
 
 ## Titel (max. 100 Zeichen)
-Mindestlohn 2027: 14,60 € – was netto bleibt und wie viel mehr das real ist
+14,60 € Mindestlohn: Wie viel bleibt netto wirklich übrig?
+
+Alternativen für A/B-Test:
+- Mindestlohn 2027: 14,60 € – was netto bleibt und wie viel mehr das real ist (bisheriger Titel)
 
 ## Beschreibung
 

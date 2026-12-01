@@ -1,7 +1,10 @@
 # Video 014 – Upload-Metadaten
 
 ## Titel (max. 100 Zeichen)
-Festgeld oder Tagesgeld? Zinsen nach Laufzeit & was nach Inflation bleibt (Bundesbank-Daten)
+Wohin mit 10.000 €? Festgeld oder Tagesgeld nachgerechnet
+
+Alternativen für A/B-Test:
+- Festgeld oder Tagesgeld? Zinsen nach Laufzeit & was nach Inflation bleibt (Bundesbank-Daten) (bisheriger Titel)
 
 ## Beschreibung
 

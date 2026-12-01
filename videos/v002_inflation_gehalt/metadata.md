@@ -1,9 +1,10 @@
 # Video 002 – Upload-Metadaten
 
 ## Titel (max. 100 Zeichen)
-22 % mehr Lohn seit 2019 – und trotzdem weniger Kaufkraft? Inflation mit echten Zahlen
+Ist dein Gehalt heute mehr wert als 2019? Löhne gegen Inflation
 
 Alternativen für A/B-Test:
+- 22 % mehr Lohn seit 2019 – und trotzdem weniger Kaufkraft? Inflation mit echten Zahlen (bisheriger Titel)
 - Was Inflation wirklich mit deinem Gehalt macht (Destatis-Daten 2015–2025)
 - 3.000 € Gehalt 2019: So viel brauchst du heute für dieselbe Kaufkraft
 

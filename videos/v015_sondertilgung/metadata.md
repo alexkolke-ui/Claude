@@ -1,7 +1,10 @@
 # Video 015 – Upload-Metadaten
 
 ## Titel (max. 100 Zeichen)
-Sondertilgung oder sparen? Warum Tilgen oft mehr bringt – die Tilgungs-Leiter
+Kredit tilgen oder sparen? Was dir mehr bringt
+
+Alternativen für A/B-Test:
+- Sondertilgung oder sparen? Warum Tilgen oft mehr bringt – die Tilgungs-Leiter (bisheriger Titel)
 
 ## Beschreibung
 
