@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutz – Rechenweg Upload-Tool</title>
+<style>
+  :root { --bg:#ffffff; --fg:#1b2333; --muted:#5a6478; --line:#e3e6ec; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0d1321; --fg:#e8ecf3; --muted:#9aa4b8; --line:#26304a; } }
+  body { background:var(--bg); color:var(--fg); font:16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; margin:0; }
+  main { max-width:720px; margin:0 auto; padding:40px 16px 64px; }
+  h1 { font-size:1.7rem; margin:0 0 4px; }
+  h2 { font-size:1.15rem; margin:32px 0 8px; }
+  p, li { color:var(--fg); }
+  .meta { color:var(--muted); margin:0 0 24px; }
+  code { font-size:.9em; }
+  hr { border:0; border-top:1px solid var(--line); margin:40px 0; }
+  a { color:inherit; }
+</style>
+</head>
+<body>
+<main>
+<h1>Datenschutzerklärung</h1>
+<p class="meta">für das interne Upload-Tool des YouTube-Kanals
+<a href="https://www.youtube.com/@derrechenweg">Rechenweg (@derrechenweg)</a> · Stand: 30.11.2026</p>
+
+<h2>1. Worum es geht</h2>
+<p>Das Rechenweg Upload-Tool ist eine nicht öffentliche Anwendung. Der Betreiber des Kanals Rechenweg nutzt sie ausschließlich für seinen eigenen YouTube-Kanal. Das Tool lädt Videos, Thumbnails und Untertitel hoch, plant Veröffentlichungstermine, pflegt Playlists und liest die Kanalstatistik aus. Andere Personen melden sich nicht an, und es werden keine Daten Dritter verarbeitet.</p>
+
+<h2>2. Welche Google-Berechtigungen genutzt werden</h2>
+<ul>
+  <li><code>youtube.upload</code> – Videos auf den eigenen Kanal hochladen</li>
+  <li><code>youtube.force-ssl</code> – Titel, Beschreibung, Veröffentlichungstermin, Thumbnails, Untertitel und Playlists des eigenen Kanals verwalten</li>
+  <li><code>yt-analytics.readonly</code> – Aufrufe, Wiedergabezeit und Abonnentenzahlen des eigenen Kanals lesen</li>
+</ul>
+
+<h2>3. Welche Daten verarbeitet werden</h2>
+<p>Das Tool verarbeitet nur Daten des eigenen Kanals: Video-IDs, Titel, Beschreibungen, Status und Termine der Videos sowie zusammengefasste, anonyme Statistikwerte von YouTube Analytics (z. B. Aufrufe pro Video, Zugriffsquellen, Länder, Gerätetypen). Personenbezogene Daten von Zuschauerinnen und Zuschauern (Namen, Kommentare, Kontodaten) werden nicht abgerufen.</p>
+
+<h2>4. Speicherung und Weitergabe</h2>
+<ul>
+  <li>Das Zugriffstoken (Refresh-Token) liegt als verschlüsseltes Geheimnis in der Arbeitsumgebung des Betreibers. Es wird nicht veröffentlicht und nicht weitergegeben.</li>
+  <li>Statistiken werden als zusammengefasste Kanalberichte für die eigene Planung gespeichert.</li>
+  <li>Es werden keine Daten verkauft, an Dritte weitergegeben oder für Werbung genutzt.</li>
+</ul>
+<p>Die Nutzung von Daten aus Google-APIs hält sich an die <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited Use). Für die Verarbeitung durch YouTube selbst gelten die <a href="https://www.youtube.com/t/terms">YouTube-Nutzungsbedingungen</a> und die <a href="https://policies.google.com/privacy">Google-Datenschutzerklärung</a>.</p>
+
+<h2>5. Zugriff widerrufen</h2>
+<p>Der Zugriff des Tools kann jederzeit unter <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> widerrufen werden.</p>
+
+<h2>6. Kontakt</h2>
+<p>Fragen zum Datenschutz gehen an den Betreiber des Kanals Rechenweg. Die Kontaktangaben stehen im Impressum bzw. im Bereich „Kanalinfo“ auf <a href="https://www.youtube.com/@derrechenweg">youtube.com/@derrechenweg</a>.</p>
+
+<hr>
+<h2 lang="en">Privacy summary (English)</h2>
+<p lang="en">The Rechenweg Upload Tool is a private application used only by the owner of the YouTube channel @derrechenweg to manage that channel: it uploads and schedules videos, thumbnails, captions and playlists, and reads aggregated channel analytics. It accesses no data of other users, does not sell or share data with third parties, and complies with the Google API Services User Data Policy, including the Limited Use requirements. Access can be revoked at any time at myaccount.google.com/permissions.</p>
+</main>
+</body>
+</html>

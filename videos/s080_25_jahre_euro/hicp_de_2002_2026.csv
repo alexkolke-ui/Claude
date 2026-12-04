@@ -1,0 +1,214 @@
+# HVPI Deutschland (2025=100): Januar 2002 und Oktober 2026. Quelle: Eurostat via EZB Data Portal,
+# Serien HICP.M.DE.N.[Code].4D0.INX, abgerufen 2026-11-30. Indizes sind qualitätsbereinigt.
+code;jan2002;okt2026;title
+000000;61.52;103.84;HICP Inflation rate - Total - Index
+010000;54.7;100.84;HICP Inflation rate - Food and non-alcoholic beverages - Index
+011000;54.48;100.78;HICP Inflation rate - Food - Index
+011100;51.44;101.61;HICP Inflation rate - Cereals and cereal products (ND) - Index
+011200;55.01;101.73;HICP Inflation rate - Live animals, and meat and other parts of slaughtered land animals (ND) - Index
+011300;46.61;105;HICP Inflation rate - Fish and other seafood (ND) - Index
+011400;52.01;98.28;HICP Inflation rate - Milk, other dairy products and eggs (ND) - Index
+011500;38.73;87.08;HICP Inflation rate - Oils and fats (ND) - Index
+011600;52.05;98.14;HICP Inflation rate - Fruits and nuts (ND) - Index
+011700;73.13;103.91;HICP Inflation rate - Vegetables, tubers, plantains, cooking bananas and pulses (ND) - Index
+011800;51.99;103.27;HICP Inflation rate - Sugar, confectionery and desserts (ND) - Index
+011900;60.51;101.14;HICP Inflation rate - Ready-made food and other food products (ND) - Index
+012000;56.3;101.23;HICP Inflation rate - Non-alcoholic beverages - Index
+012100;45.3;96.03;HICP Inflation rate - Fruit and vegetable juices (ND) - Index
+012200;52.96;102.45;HICP Inflation rate - Coffee and coffee substitutes (ND) - Index
+012300;80.54;100.87;HICP Inflation rate - Tea, mate and other plant-derived products for infusion (ND) - Index
+012500;62.46;104.8;HICP Inflation rate - Water (ND) - Index
+012600;57.78;99.79;HICP Inflation rate - Soft drinks (ND) - Index
+020000;44.78;104.49;HICP Inflation rate - Alcoholic beverages, tobacco and narcotics - Index
+021000;66.56;101.58;HICP Inflation rate - Alcoholic beverages - Index
+021100;75.21;100.73;HICP Inflation rate - Spirits and liquors (ND) - Index
+021200;67.51;100.34;HICP Inflation rate - Wine (ND) - Index
+021300;62.65;103.53;HICP Inflation rate - Beer (ND) - Index
+023000;33.61;107.15;HICP Inflation rate - Tobacco (ND) - Index
+030000;81.44;102.83;HICP Inflation rate - Clothing and footwear - Index
+031000;82.07;102.94;HICP Inflation rate - Clothing - Index
+031100;88.16;103.14;HICP Inflation rate - Clothing materials (SD) - Index
+031200;83.53;102.87;HICP Inflation rate - Garments (SD) - Index
+031300;68.12;103.46;HICP Inflation rate - Other articles of clothing and clothing accessories (SD) - Index
+031400;59.9;105.64;HICP Inflation rate - Cleaning, repair, tailoring and hire of clothing (S) - Index
+032000;78.74;102.25;HICP Inflation rate - Footwear - Index
+032100;79.76;102.22;HICP Inflation rate - Shoes and other footwear (SD) - Index
+032200;50.41;104.63;HICP Inflation rate - Cleaning, repair and hire of footwear (S) - Index
+040000;57.46;101.95;HICP Inflation rate - Housing, water, electricity, gas and other fuels - Index
+041000;72.99;102.77;HICP Inflation rate - Actual rental payments made for housing - Index
+041100;72.57;102.87;HICP Inflation rate - Actual rental payments made by tenants for main residence (S) - Index
+041200;81.78;101.83;HICP Inflation rate - Other actual rental payments (S) - Index
+043000;52.02;103.5;HICP Inflation rate - Maintenance, repair and security of the dwelling - Index
+043100;62.31;101.2;HICP Inflation rate - Security equipment and materials for dwelling maintenance and repair - Index
+043200;41.47;107.13;HICP Inflation rate - Services for the maintenance, repair and security of the dwelling (S) - Index
+044000;67.92;104.47;HICP Inflation rate - Water supply and miscellaneous services relating to the dwelling - Index
+044100;62.12;105.53;HICP Inflation rate - Water supply (ND) - Index
+044200;74.59;104.16;HICP Inflation rate - Refuse collection (S) - Index
+044300;71;104.49;HICP Inflation rate - Sewage collection (S) - Index
+044400;64.42;104.13;HICP Inflation rate - Other services related to the dwelling (S) - Index
+045000;37.92;99.25;HICP Inflation rate - Electricity, gas and other fuels - Index
+045100;39.27;94.85;HICP Inflation rate - Electricity (ND) - Index
+045200;35.8;98.86;HICP Inflation rate - Gas (ND) - Index
+045300;45.43;143.71;HICP Inflation rate - Liquid fuels (ND) - Index
+045400;52.11;110.72;HICP Inflation rate - Solid fuels (ND) - Index
+045500;38.86;100.54;HICP Inflation rate - Other energy for heating and cooling (ND) - Index
+050000;77.28;99.81;HICP Inflation rate - Furnishings, household equipment and routine household maintenance - Index
+051000;73.01;99.52;HICP Inflation rate - Furniture, furnishings, and loose carpets - Index
+051100;73.06;99.43;HICP Inflation rate - Furniture, furnishings and loose carpets (D) - Index
+052000;76.77;100.92;HICP Inflation rate - Household textiles - Index
+052100;76.77;100.92;HICP Inflation rate - Household textiles (SD) - Index
+053000;102.02;97.51;HICP Inflation rate - Household appliances - Index
+053100;113.72;96.91;HICP Inflation rate - Major electric and other household appliances (D) - Index
+053200;89.76;97.7;HICP Inflation rate - Small household appliances (SD) - Index
+053300;55.47;104.46;HICP Inflation rate - Repair, installation and hire of household appliances (S) - Index
+054000;69.71;100.16;HICP Inflation rate - Glassware, tableware and household utensils (SD) - Index
+055000;82.91;98.27;HICP Inflation rate - Tools and equipment for house and garden - Index
+055100;96.17;97.81;HICP Inflation rate - Motorized tools and equipment (D) - Index
+055200;76.71;98.19;HICP Inflation rate - Non-motorized tools and miscellaneous accessories (SD) - Index
+056000;64.86;102.32;HICP Inflation rate - Goods and services for routine household maintenance - Index
+056100;77.08;100.52;HICP Inflation rate - Non-durable household goods (ND) - Index
+056200;49.16;104.43;HICP Inflation rate - Domestic services and household services (S) - Index
+060000;58.44;106.77;HICP Inflation rate - Health - Index
+061000;54.97;110.62;HICP Inflation rate - Medicines and health products - Index
+061100;52.05;121.81;HICP Inflation rate - Medicines (ND) - Index
+061200;91.43;101.95;HICP Inflation rate - Medical products (ND) - Index
+061300;52.74;103.04;HICP Inflation rate - Assistive products (D) - Index
+062000;75.32;103.24;HICP Inflation rate - Outpatient care services - Index
+062100;91.76;100;HICP Inflation rate - Preventive care services (S) - Index
+062200;74.5;103.86;HICP Inflation rate - Outpatient dental services (S) - Index
+062300;57.03;104.3;HICP Inflation rate - Other outpatient care services (S) - Index
+063000;46.27;106.94;HICP Inflation rate - Inpatient care services - Index
+063100;50.63;103.88;HICP Inflation rate - Inpatient curative and rehabilitative services (S) - Index
+063200;42.91;108.81;HICP Inflation rate - Inpatient long-term care services (S) - Index
+070000;58.05;108.54;HICP Inflation rate - Transport - Index
+071000;66.41;101.81;HICP Inflation rate - Purchase of vehicles - Index
+071100;65.41;102.5;HICP Inflation rate - Motor cars (D) - Index
+071200;64.67;99.79;HICP Inflation rate - Motorcycles (D) - Index
+071300;75.77;97.34;HICP Inflation rate - Bicycles (D) - Index
+072000;54.15;113.89;HICP Inflation rate - Operation of personal transport equipment - Index
+072100;70.82;99.92;HICP Inflation rate - Parts and accessories for personal transport equipment (SD) - Index
+072200;54.43;127.31;HICP Inflation rate - Fuels and lubricants for personal transport equipment (ND) - Index
+072300;45.84;106;HICP Inflation rate - Maintenance and repair of personal transport equipment (S) - Index
+072400;63.17;101.17;HICP Inflation rate - Other services related to personal transport equipment (S) - Index
+073000;57.24;106.72;HICP Inflation rate - Passenger transport services - Index
+073100;66.66;103.82;HICP Inflation rate - Passenger transport by railway (S) - Index
+073200;49.25;104.93;HICP Inflation rate - Passenger transport by road (S) - Index
+073300;43.46;112.8;HICP Inflation rate - Passenger transport by air (S) - Index
+073400;50.71;104.42;HICP Inflation rate - Passenger transport by sea and inland waterway (S) - Index
+073500;67.05;106.67;HICP Inflation rate - Combined passenger transport (S) - Index
+074000;67.87;102.04;HICP Inflation rate - Transport services for goods - Index
+074100;69.14;101.09;HICP Inflation rate - Postal and courier services (S) - Index
+074900;61.96;105.25;HICP Inflation rate - Other transport of goods (S) - Index
+080000;147.23;102.04;HICP Inflation rate - Information and communication - Index
+081000;331.21;104.26;HICP Inflation rate - Information and communication equipment - Index
+081100;169.02;99.39;HICP Inflation rate - Fixed telephone equipment (D) - Index
+081300;390.27;109.84;HICP Inflation rate - Information processing equipment (D) - Index
+081400;333.25;92.71;HICP Inflation rate - Equipment for the reception, recording and reproduction of sound and vision (D) - Index
+081500;200.46;143.52;HICP Inflation rate - Unrecorded recording media (SD) - Index
+082000;70.45;106.52;HICP Inflation rate - Software, excluding games (S) - Index
+083000;110.37;100.02;HICP Inflation rate - Information and communication services - Index
+083100;107.52;102.44;HICP Inflation rate - Fixed communication services (S) - Index
+083200;142.35;98.39;HICP Inflation rate - Mobile communication services (S) - Index
+083300;123.66;99.92;HICP Inflation rate - Internet access provision services and online storage services (S) - Index
+083400;116.77;101.33;HICP Inflation rate - Bundled telecommunication services (S) - Index
+083500;65.18;102.76;HICP Inflation rate - Repair and rental of information and communication equipment (S) - Index
+083900;74.82;98.84;HICP Inflation rate - Other information and communication services (S) - Index
+090000;58.94;103.72;HICP Inflation rate - Recreation, sport and culture - Index
+091000;88.42;100.32;HICP Inflation rate - Recreational durables - Index
+091100;141.38;99.13;HICP Inflation rate - Photographic and cinematographic equipment and optical instruments (D) - Index
+091200;49.54;101.61;HICP Inflation rate - Major recreational durables (D) - Index
+092000;93.9;97.63;HICP Inflation rate - Other recreational goods - Index
+092100;95.59;97.68;HICP Inflation rate - Games, toys and hobby-related articles (SD) - Index
+092200;90.56;97.66;HICP Inflation rate - Sporting, camping and open-air recreation equipment (SD) - Index
+093000;61.38;101.93;HICP Inflation rate - Garden products and pets - Index
+093100;60.3;102.35;HICP Inflation rate - Garden products, plants and flowers (ND) - Index
+093200;63.69;101.4;HICP Inflation rate - Pets and pet products (D) - Index
+094000;53.37;101.38;HICP Inflation rate - Recreational services - Index
+094500;55.5;100.54;HICP Inflation rate - Veterinary and other services for pets (S) - Index
+094600;53.95;104.03;HICP Inflation rate - Recreational and sporting services (S) - Index
+095000;83.96;99.41;HICP Inflation rate - Cultural goods - Index
+095100;69.93;97.8;HICP Inflation rate - Musical instruments (D) - Index
+095200;93.14;100.67;HICP Inflation rate - Audiovisual media (SD) - Index
+096000;61.54;104.48;HICP Inflation rate - Cultural services - Index
+096100;61.39;104.35;HICP Inflation rate - Services provided by cinemas, theatres and concert venues (S) - Index
+096300;85.32;103.16;HICP Inflation rate - Photographic services (S) - Index
+096900;64.45;103.68;HICP Inflation rate - Other cultural services (S) - Index
+097000;54.44;103.95;HICP Inflation rate - Newspapers, books and stationery - Index
+097100;72.72;101.89;HICP Inflation rate - Books (SD) - Index
+097200;38.9;106.52;HICP Inflation rate - Newspapers and periodicals (ND) - Index
+097300;75.1;103.42;HICP Inflation rate - Miscellaneous printed matter (ND) - Index
+097400;59.06;101.34;HICP Inflation rate - Stationery and drawing materials (ND) - Index
+098000;45.7;110.92;HICP Inflation rate - Package holidays (S) - Index
+100000;65.15;105.57;HICP Inflation rate - Education services - Index
+101000;77.72;107.45;HICP Inflation rate - Early childhood and primary education (S) - Index
+105000;43.75;103.97;HICP Inflation rate - Education not defined by level (S) - Index
+110000;52.09;103.99;HICP Inflation rate - Restaurants and accommodation services - Index
+111000;53.43;103.9;HICP Inflation rate - Food and beverage serving services - Index
+111100;53.67;103.88;HICP Inflation rate - Restaurants, cafes and the like (S) - Index
+111200;51.63;104.01;HICP Inflation rate - Canteens, cafeterias and refectories (S) - Index
+112000;47.61;104.38;HICP Inflation rate - Accommodation services (S) - Index
+120000;66.13;102.54;HICP Inflation rate - Insurance and financial services - Index
+121000;59.87;103.19;HICP Inflation rate - Insurance - Index
+121100;82.22;100.59;HICP Inflation rate - Life and accident insurance (S) - Index
+121200;43.58;108.75;HICP Inflation rate - Insurance connected with health (S) - Index
+121300;100.14;93.52;HICP Inflation rate - Insurance connected with dwellings (S) - Index
+121400;58.53;102.64;HICP Inflation rate - Insurance connected with transport (S) - Index
+121900;64.13;104.88;HICP Inflation rate - Other insurance (S) - Index
+122000;102.77;100.9;HICP Inflation rate - Financial services - Index
+122200;102.77;100.9;HICP Inflation rate - Explicit charges by deposit-taking corporations (S) - Index
+130000;64.33;104.36;HICP Inflation rate - Personal care, social protection and miscellaneous goods and services - Index
+131000;68.18;103.39;HICP Inflation rate - Personal care - Index
+131100;95.44;97.9;HICP Inflation rate - Electric appliances for personal care (SD) - Index
+131200;79;101.96;HICP Inflation rate - Other appliances, articles and products for personal care (ND) - Index
+131300;57.07;105.1;HICP Inflation rate - Hairdressing salons and personal grooming establishments (S) - Index
+132000;59.91;105.6;HICP Inflation rate - Other personal effects - Index
+132100;50.51;109.19;HICP Inflation rate - Jewellery and watches (D) - Index
+132900;75.91;99.96;HICP Inflation rate - Other personal effects n.e.c. (SD) - Index
+133000;56.79;105.45;HICP Inflation rate - Social protection (S) - Index
+139000;63.22;104.49;HICP Inflation rate - Other services (S) - Index
+ADMFUL;56.75;105.88;HICP Inflation rate - Fully administered prices - Index
+ADMIN0;62.08;105.96;HICP Inflation rate - Administered prices - Index
+ADMIXE;64.72;105.96;HICP Inflation rate - Administered prices excluding energy - Index
+ADMMAI;65.68;105.9;HICP Inflation rate - Mainly administered prices - Index
+ADMXEF;64.72;105.96;HICP Inflation rate - Administered prices excluding energy and food - Index
+COMM00;122.7;100.35;HICP Inflation rate - Services related to communication - Index
+EDUHS0;59.75;106.51;HICP Inflation rate - Education, health and social protection - Index
+EFOODU;47.29;108.07;HICP Inflation rate - Energy and unprocessed food - Index
+ELGAS0;37.79;96.79;HICP Inflation rate - Electricity and gas - Index
+ESEAS0;45.85;108.55;HICP Inflation rate - Energy and seasonal food - Index
+FDPXAT;52.68;99.89;HICP Inflation rate - Processed food excluding alcohol and tobacco - Index
+FOOD00;51.62;101.58;HICP Inflation rate - Food including alcohol and tobacco - Index
+FOODPR;49.09;101.14;HICP Inflation rate - Processed food including alcohol and tobacco - Index
+FOODPX;55.05;100.15;HICP Inflation rate - Food excluding tobacco - Index
+FOODUN;58.41;102.92;HICP Inflation rate - Unprocessed food - Index
+FROOPP;55.17;105.5;HICP Inflation rate - Frequent out-of-pocket purchases - Index
+FUELL0;50.67;128.63;HICP Inflation rate - Liquid fuels and fuels and lubricants for personal transport equipment - Index
+GOODS0;60.19;103.53;HICP Inflation rate - Goods (overall index excluding services) - Index
+HOUSE0;69.32;103.14;HICP Inflation rate - Services related to housing - Index
+IGOODS;64.29;104.38;HICP Inflation rate - Industrial goods - Index
+IGXE00;75.78;102.43;HICP Inflation rate - Non-energy industrial goods - Index
+IGXEDU;86.05;101.51;HICP Inflation rate - Non-energy industrial goods, durables only - Index
+IGXEND;60.24;105.27;HICP Inflation rate - Non-energy industrial goods, non-durables only - Index
+IGXESD;81.18;101.15;HICP Inflation rate - Non-energy industrial goods, semi-durables only - Index
+MISC00;63.31;104.55;HICP Inflation rate - Services - miscellaneous - Index
+NRGY00;43;110.32;HICP Inflation rate - Energy - Index
+RECR00;54.19;104.83;HICP Inflation rate - Services related to recreation, including repairs and personal care - Index
+RECR01;47.07;107.97;HICP Inflation rate - Services related to package holidays and accommodation - Index
+RECR02;56.92;103.72;HICP Inflation rate - Services related to recreation, excluding package holidays and accommodation - Index
+SEAS00;62.39;101.07;HICP Inflation rate - Seasonal food - Index
+SERV00;63.67;104.2;HICP Inflation rate - Services (overall index excluding goods) - Index
+TRANSP;55.17;104.91;HICP Inflation rate - Services related to transport - Index
+X02000;62.4;103.82;HICP Inflation rate - Total excluding alcohol and tobacco - Index
+X02300;62.49;103.78;HICP Inflation rate - Total excluding tobacco - Index
+X04000;63.07;104.22;HICP Inflation rate - Total excluding housing - Index
+XADMFU;61.71;103.66;HICP Inflation rate - Total excluding fully administered prices - Index
+XADMIN;61.67;103.48;HICP Inflation rate - Total excluding administered prices - Index
+XADMMA;61.45;103.69;HICP Inflation rate - Total excluding mainly administered prices - Index
+XE0000;64.57;103.19;HICP Inflation rate - Total excluding energy - Index
+XEDUHS;61.57;103.53;HICP Inflation rate - Total excluding Education, health and social protection - Index
+XEF000;68.11;103.55;HICP Inflation rate - Total excluding energy, food, alcohol and tobacco - Index
+XEFUN0;64.88;103.21;HICP Inflation rate - Total excluding energy and unprocessed food - Index
+XESEAS;64.63;103.25;HICP Inflation rate - Total excluding energy and seasonal food - Index
+XFROOP;65.4;102.91;HICP Inflation rate - Total excluding frequent out-of-pocket purchases - Index
+XFUELL;62.23;102.86;HICP Inflation rate - Total excluding liquid fuels and lubricants for personal transport equipment - Index
+XSEAS0;61.47;103.9;HICP Inflation rate - Total excluding seasonal food - Index

@@ -1,9 +1,10 @@
 # Video 001 – Upload-Metadaten
 
 ## Titel (max. 100 Zeichen)
-200 € im Monat: Warum 10 Jahre früher anfangen mehr als doppelt so viel bringt
+Wie viel bringt es, 10 Jahre früher zu sparen? 200 € im Monat nachgerechnet
 
 Alternativen für A/B-Test:
+- 200 € im Monat: Warum 10 Jahre früher anfangen mehr als doppelt so viel bringt (bisheriger Titel)
 - 10 Jahre zu spät mit dem Sparen? Das kostet dich 281.000 €
 - Zinseszins nachgerechnet: Sparschwein vs. Tagesgeld vs. ETF (30 Jahre)
 
