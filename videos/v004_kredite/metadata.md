@@ -1,9 +1,10 @@
 # Video 004 – Upload-Metadaten
 
 ## Titel (max. 100 Zeichen)
-0,52 % fürs Sparen, 9,59 % für den Dispo: Was Kredite wirklich kosten (Bundesbank-Daten)
+Was kostet dich der Dispo wirklich? Alle Kreditzinsen nachgerechnet
 
 Alternativen für A/B-Test:
+- 0,52 % fürs Sparen, 9,59 % für den Dispo: Was Kredite wirklich kosten (Bundesbank-Daten) (bisheriger Titel)
 - Dispo, Ratenkredit, Baufinanzierung: Was Kredite in Deutschland wirklich kosten
 - 300.000 € Baukredit: 722 € mehr pro Monat als 2020 – nur durch den Zins
 

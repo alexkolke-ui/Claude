@@ -1,9 +1,10 @@
 # Video 003 – Upload-Metadaten
 
 ## Titel (max. 100 Zeichen)
-0,52 % Zins, 3,3 % Inflation: Lohnt sich Tagesgeld noch? Mit Bundesbank-Daten nachgerechnet
+Lohnt sich Tagesgeld noch? Was nach Inflation von deinem Geld bleibt
 
 Alternativen für A/B-Test:
+- 0,52 % Zins, 3,3 % Inflation: Lohnt sich Tagesgeld noch? Mit Bundesbank-Daten nachgerechnet (bisheriger Titel)
 - Lohnt sich Tagesgeld nach Inflation und Steuern noch? Echte Zahlen 2015–2026
 - 10.000 € seit 2015 auf dem Konto: Was davon real übrig ist
 

@@ -1,7 +1,10 @@
 # Video 016 – Upload-Metadaten
 
 ## Titel (max. 100 Zeichen)
-Krankenkasse 2027: Bis zu 49 € mehr im Monat – obwohl der Beitragssatz gleich bleibt
+Zahlst du 2027 mehr für die Krankenkasse? Nachgerechnet
+
+Alternativen für A/B-Test:
+- Krankenkasse 2027: Bis zu 49 € mehr im Monat – obwohl der Beitragssatz gleich bleibt (bisheriger Titel)
 
 ## Beschreibung
 

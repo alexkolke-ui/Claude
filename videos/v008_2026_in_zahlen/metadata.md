@@ -1,7 +1,10 @@
 # Video 008 – Upload-Metadaten
 
 ## Titel (max. 100 Zeichen)
-2026 in Zahlen: Inflation, Zinsen, Immobilienpreise – der Jahresrückblick mit Bundesbank-Daten
+2026 in Zahlen: Was das Jahr für dein Geld bedeutet hat
+
+Alternativen für A/B-Test:
+- 2026 in Zahlen: Inflation, Zinsen, Immobilienpreise – der Jahresrückblick mit Bundesbank-Daten (bisheriger Titel)
 
 ## Beschreibung
 

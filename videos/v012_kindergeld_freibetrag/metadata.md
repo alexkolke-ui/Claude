@@ -1,7 +1,10 @@
 # Video 012 – Upload-Metadaten
 
 ## Titel (max. 100 Zeichen)
-Kindergeld oder Kinderfreibetrag? Ab 86.100 € lohnt sich der Freibetrag (2026 nachgerechnet)
+Kindergeld oder Kinderfreibetrag: Ab welchem Einkommen bekommst du mehr?
+
+Alternativen für A/B-Test:
+- Kindergeld oder Kinderfreibetrag? Ab 86.100 € lohnt sich der Freibetrag (2026 nachgerechnet) (bisheriger Titel)
 
 ## Beschreibung
 

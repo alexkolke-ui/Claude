@@ -37,11 +37,17 @@ Hinweis: Alle Inhalte dienen der Bildung und sind keine Anlageberatung. Die Spre
 
 ## 4. Kanal-Keywords (Einstellungen → Kanal → Grundlegende Infos)
 
+Stand 01.12.2026 (30 Keywords, 416 von max. 500 Zeichen; deckt die geplanten Themen bis Februar 2027 und die
+freien Short-Formate ab, keine Produktnamen):
+
 ```
-rechenweg, finanzen einfach erklärt, sparen, etf, etf sparplan, zinseszins, inflation, geld anlegen, vermögensaufbau, altersvorsorge, rente, steuern, wirtschaft erklärt, finanzbildung, tagesgeld, msci world
+rechenweg, finanzen einfach erklärt, geld einfach erklärt, wirtschaft einfach erklärt, finanzbildung, inflation, preise, kaufkraft, brutto netto, gehalt, mindestlohn, steuern, steuererklärung, rente, altersvorsorge, kindergeld, krankenkasse, sparen, zinseszins, tagesgeld, festgeld, kredit, dispo, mieten oder kaufen, etf sparplan, energiepreise, lebensmittelpreise, verbraucherpreise, zahlen und fakten, geld shorts
 ```
 
-Land des Wohnsitzes: **Deutschland** (wichtig für die Werbepreise und später fürs Partnerprogramm).
+Kanal-Keywords haben nur geringen Einfluss auf die Suche; Titel, Beschreibungen und Video-Tags zählen mehr.
+Bei neuen Themenschwerpunkten die Liste anpassen (Limit 500 Zeichen).
+
+Land des Wohnsitzes: **Deutschland** (gesetzt; wichtig für die Werbepreise und später fürs Partnerprogramm).
 
 ## 5. Upload-Standardeinstellungen (Einstellungen → Upload-Standardeinstellungen)
 

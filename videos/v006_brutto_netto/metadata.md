@@ -1,7 +1,10 @@
 # Video 006 – Upload-Metadaten
 
 ## Titel (max. 100 Zeichen)
-3.000 € brutto = 2.054 € netto: Was vom Gehalt 2026 wirklich bleibt (offizieller Rechenweg)
+Wie viel bleibt dir von deinem Gehalt? Brutto-Netto 2026 nachgerechnet
+
+Alternativen für A/B-Test:
+- 3.000 € brutto = 2.054 € netto: Was vom Gehalt 2026 wirklich bleibt (offizieller Rechenweg) (bisheriger Titel)
 
 ## Beschreibung
 

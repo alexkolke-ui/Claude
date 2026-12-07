@@ -1,7 +1,10 @@
 # Video 007 – Upload-Metadaten
 
 ## Titel (max. 100 Zeichen)
-Weihnachtsgeld 2026: Warum von 3.500 € nur 1.916 € netto bleiben
+Warum dir vom Weihnachtsgeld nur gut die Hälfte bleibt
+
+Alternativen für A/B-Test:
+- Weihnachtsgeld 2026: Warum von 3.500 € nur 1.916 € netto bleiben (bisheriger Titel)
 
 ## Beschreibung
 

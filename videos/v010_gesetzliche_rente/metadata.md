@@ -1,7 +1,10 @@
 # Video 010 – Upload-Metadaten
 
 ## Titel (max. 100 Zeichen)
-3.000 € brutto = 1.326 € Rente? So viel gesetzliche Rente bringt dein Gehalt
+Wie viel Rente bringt dein Gehalt? Nachgerechnet
+
+Alternativen für A/B-Test:
+- 3.000 € brutto = 1.326 € Rente? So viel gesetzliche Rente bringt dein Gehalt (bisheriger Titel)
 
 ## Beschreibung
 
